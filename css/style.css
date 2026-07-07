@@ -1,0 +1,207 @@
+/* My Shoes Hub - Custom Styles & Styling Utilities */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Design Tokens - Leather, Ebony, and Gold Theme */
+  --color-primary: #7C2D12;      /* Deep mahogany/rust brown */
+  --color-primary-light: #9A3412;
+  --color-primary-dark: #431407;
+  --color-accent: #D97706;       /* Amber / mustard gold */
+  --color-accent-light: #F59E0B;
+  --color-bg-light: #FDFBF7;     /* Warm cream */
+  --color-bg-dark: #120E0D;      /* Deep charcoal/black with a warm undertone */
+  --color-text-dark: #1E1B1A;    /* Soft warm black */
+  --color-text-light: #F3F4F6;
+  --font-heading: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* Matches the sticky navbar height */
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-light);
+  color: var(--color-text-dark);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Custom Scrollbar styled with warm leather tones */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1ECE4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-light);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-35px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(35px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulseBorder {
+  0% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(217, 119, 6, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0); }
+}
+
+/* Scroll reveal utility classes (used via IntersectionObserver) */
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Custom premium components and utilities */
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-dark {
+  background: linear-gradient(135deg, #FDFBF7 30%, var(--color-accent-light) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-warm-dark {
+  background-color: var(--color-bg-dark);
+}
+
+.border-warm {
+  border-color: #E7DFD3;
+}
+
+/* Leather Texture Effect Overlay */
+.leather-grain {
+  position: relative;
+}
+
+.leather-grain::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  opacity: 0.02;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Hover effects */
+.card-premium {
+  background: #FFFFFF;
+  border: 1px solid #ECE6DD;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-premium:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -15px rgba(67, 20, 7, 0.08);
+  border-color: #D4C3B3;
+}
+
+.btn-pulse {
+  animation: pulseBorder 2s infinite;
+}
+
+.image-zoom-parent {
+  overflow: hidden;
+}
+
+.image-zoom-parent img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.image-zoom-parent:hover img {
+  transform: scale(1.08);
+}
+
+/* Glassmorphism class */
+.glass-nav {
+  background: rgba(253, 251, 247, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(231, 223, 211, 0.5);
+}
+
+.glass-nav-scrolled {
+  background: rgba(253, 251, 247, 0.95);
+  box-shadow: 0 10px 30px -10px rgba(67, 20, 7, 0.06);
+}
+
+/* Carousel Testimonial Dot Styles */
+.dot-active {
+  background-color: var(--color-primary) !important;
+  width: 1.5rem !important;
+}
+
+/* Rental calculator slider style */
+input[type="range"]::-webkit-slider-thumb {
+  background: var(--color-primary);
+  border: 2px solid #FFF;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+input[type="range"]::-moz-range-thumb {
+  background: var(--color-primary);
+  border: 2px solid #FFF;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
