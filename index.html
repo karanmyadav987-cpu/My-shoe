@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>My Shoes Hub | Premium Shoe Store in Bardoli, Gujarat</title>
+  <meta name="description" content="Established in 2005, My Shoes Hub in Bardoli offers premium Chelsea boots, sneakers, riding shoes, and formal shoe rentals. Explore our unique buy-back & refurbishment program.">
+  <meta name="keywords" content="My Shoes Hub, shoe rental Bardoli, buy back shoes Gujarat, refurbished boots, Chelsea boots Bardoli, riding shoes, Kritesh Yadav, shoe shop Bardoli">
+  <meta name="author" content="Kritesh Yadav">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.myshoeshub.com/">
+  <meta property="og:title" content="My Shoes Hub | 20+ Years of Trust in Bardoli, Gujarat">
+  <meta property="og:description" content="Handcrafted boots, sports footwear, sneakers, and unique formal rentals. Visit Bardoli's premium shoe hub established in 2005.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&q=80&w=1200">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="My Shoes Hub | Premium Shoe Store in Bardoli">
+  <meta property="twitter:description" content="Handcrafted boots, sports footwear, sneakers, and unique formal rentals. Visit Bardoli's premium shoe hub established in 2005.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&q=80&w=32">
+
+  <!-- Google Fonts & Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Custom Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#7C2D12', /* Deep mahogany rust */
+              light: '#9A3412',
+              dark: '#431407',
+            },
+            accent: {
+              DEFAULT: '#D97706', /* Warm Amber */
+              light: '#F59E0B',
+              dark: '#B45309',
+            },
+            cream: {
+              DEFAULT: '#FDFBF7', /* Warm off-white background */
+              dark: '#F4EFE6',
+            },
+            ebony: {
+              DEFAULT: '#120E0D', /* Soft warm black */
+              light: '#1E1614',
+            }
+          },
+          fontFamily: {
+            heading: ['Sora', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'premium': '16px',
+            'button': '8px'
+          },
+          boxShadow: {
+            'premium': '0 10px 30px -10px rgba(67, 20, 7, 0.08)',
+            'premium-hover': '0 20px 40px -15px rgba(67, 20, 7, 0.15)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- LocalBusiness Schema JSON-LD -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ShoeStore",
+      "name": "My Shoes Hub",
+      "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&q=80&w=800",
+      "@id": "https://www.myshoeshub.com/#store",
+      "url": "https://www.myshoeshub.com/",
+      "telephone": "+911234567892",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Opp. Sardar Vallabhbhai Patel Statue, Station Road",
+        "addressLocality": "Bardoli",
+        "addressRegion": "Gujarat",
+        "postalCode": "394601",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "21.1197",
+        "longitude": "73.1147"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "10:00",
+        "closes": "21:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/myshoeshub",
+        "https://www.instagram.com/myshoeshub"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Kritesh Yadav"
+      },
+      "foundingDate": "2005"
+    }
+  </script>
+</head>
+<body class="leather-grain min-h-screen">
+
+  <!-- 1. STICKY NAVBAR -->
+  <header id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center space-x-2 group">
+          <span class="text-2xl font-extrabold tracking-tight text-primary transition-colors group-hover:text-primary-light">
+            My Shoes<span class="text-accent font-semibold">Hub</span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-700">
+          <a href="#home" class="nav-link hover:text-primary transition-colors py-2 border-b-2 border-transparent">Home</a>
+          <a href="#products" class="nav-link hover:text-primary transition-colors py-2 border-b-2 border-transparent">Products</a>
+          <a href="#usps" class="nav-link hover:text-primary transition-colors py-2 border-b-2 border-transparent">Refurbished</a>
+          <a href="#rental" class="nav-link hover:text-primary transition-colors py-2 border-b-2 border-transparent">Rental</a>
+          <a href="#about" class="nav-link hover:text-primary transition-colors py-2 border-b-2 border-transparent">About</a>
+          <a href="#contact" class="nav-link hover:text-primary transition-colors py-2 border-b-2 border-transparent">Contact</a>
+        </nav>
+
+        <!-- CTA Buttons -->
+        <div class="hidden sm:flex items-center space-x-4">
+          <!-- WhatsApp Icon Action -->
+          <a id="nav-whatsapp-btn" href="#" target="_blank" class="p-2.5 bg-green-100 text-green-700 rounded-full hover:bg-green-200 transition-colors" aria-label="Chat on WhatsApp">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+          </a>
+          <!-- Primary Call Button -->
+          <a id="nav-call-btn" href="tel:+911234567892" class="inline-flex items-center px-4 py-2.5 border border-transparent text-sm font-semibold rounded-button text-white bg-primary hover:bg-primary-light transition-all shadow-sm hover:shadow">
+            <i data-lucide="phone" class="w-4 h-4 mr-2"></i>
+            Call: 12345 67892
+          </a>
+        </div>
+
+        <!-- Mobile Hamburg Menu Trigger -->
+        <div class="md:hidden flex items-center space-x-3">
+          <a id="mobile-quick-call" href="tel:+911234567892" class="p-2 bg-primary text-white rounded-button sm:hidden" aria-label="Call Now">
+            <i data-lucide="phone" class="w-5 h-5"></i>
+          </a>
+          <button id="mobile-menu-btn" class="p-2 text-gray-700 hover:text-primary focus:outline-none" aria-label="Toggle Menu">
+            <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+            <i data-lucide="x" id="close-icon" class="w-6 h-6 hidden"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Navigation -->
+    <div id="mobile-drawer" class="hidden md:hidden absolute top-20 left-0 w-full bg-cream border-b border-warm transition-all duration-300">
+      <div class="px-4 pt-2 pb-6 space-y-3">
+        <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-md text-base font-semibold text-gray-700 hover:bg-cream-dark hover:text-primary transition-colors">Home</a>
+        <a href="#products" class="mobile-nav-link block px-3 py-2.5 rounded-md text-base font-semibold text-gray-700 hover:bg-cream-dark hover:text-primary transition-colors">Products</a>
+        <a href="#usps" class="mobile-nav-link block px-3 py-2.5 rounded-md text-base font-semibold text-gray-700 hover:bg-cream-dark hover:text-primary transition-colors">Refurbished &amp; USPs</a>
+        <a href="#rental" class="mobile-nav-link block px-3 py-2.5 rounded-md text-base font-semibold text-gray-700 hover:bg-cream-dark hover:text-primary transition-colors">Formal Shoe Rental</a>
+        <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-md text-base font-semibold text-gray-700 hover:bg-cream-dark hover:text-primary transition-colors">About Store</a>
+        <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-md text-base font-semibold text-gray-700 hover:bg-cream-dark hover:text-primary transition-colors">Contact</a>
+        
+        <div class="pt-4 flex flex-col space-y-3 border-t border-warm-dark/10">
+          <a id="mobile-whatsapp-btn" href="#" target="_blank" class="flex items-center justify-center w-full px-4 py-3 bg-green-600 text-white rounded-button font-bold text-sm hover:bg-green-700 transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4 mr-2"></i>
+            WhatsApp Us
+          </a>
+          <a href="tel:+911234567892" class="flex items-center justify-center w-full px-4 py-3 bg-primary text-white rounded-button font-bold text-sm hover:bg-primary-light transition-colors">
+            <i data-lucide="phone" class="w-4 h-4 mr-2"></i>
+            Call: +91 12345 67892
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <section id="home" class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-gradient-to-br from-cream to-cream-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Hero Text content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal">
+          <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20">
+            <i data-lucide="award" class="w-3.5 h-3.5 mr-1.5"></i>
+            Trusted in Bardoli since 2005 (20+ Years)
+          </div>
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-gray-900 leading-tight">
+            Gujarat's Premium Shoe Hub <span class="text-gradient block mt-1">Under One Roof</span>
+          </h1>
+          <p class="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto lg:mx-0">
+            Step into style with Bardoli's widest collection of Chelsea boots, sneakers, riding footwear, sport shoes, and elegant formals. Serving <span class="font-bold text-primary">45+ recurring customers daily</span> with premium options and shoe rental starting at ₹199/day.
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center lg:justify-start items-center space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
+            <a href="tel:+911234567892" class="btn-pulse flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-primary text-white font-bold rounded-button hover:bg-primary-light transition-all shadow-lg hover:shadow-xl">
+              <i data-lucide="phone-call" class="w-5 h-5 mr-2"></i>
+              Call Now: 12345 67892
+            </a>
+            <a id="hero-whatsapp-btn" href="#" target="_blank" class="flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-white border border-gray-200 text-green-700 font-bold rounded-button hover:bg-green-50 transition-all shadow-sm">
+              <i data-lucide="message-square-more" class="w-5 h-5 mr-2 text-green-600"></i>
+              Chat on WhatsApp
+            </a>
+            <a href="#products" class="flex items-center justify-center text-sm font-semibold text-gray-700 hover:text-primary transition-colors group">
+              Explore Collection
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero image area -->
+        <div class="lg:col-span-5 relative flex justify-center reveal-right">
+          <div class="relative w-full max-w-md sm:max-w-lg aspect-square">
+            <!-- Background decorative shape -->
+            <div class="absolute inset-0 bg-gradient-to-tr from-primary/10 to-accent/10 rounded-full blur-2xl -z-10 scale-95"></div>
+            <!-- Main Hero Image (Shoe illustration/photo) -->
+            <!-- TODO: Replace this Unsplash image with a high-res photo of the store front or premium shoes -->
+            <img src="https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&q=80&w=800" 
+                 alt="Premium Chelsea Boots from My Shoes Hub" 
+                 class="w-full h-full object-contain filter drop-shadow-[0_25px_25px_rgba(67,20,7,0.15)] rounded-2xl">
+            <!-- Badge -->
+            <div class="absolute bottom-4 left-4 bg-white/95 backdrop-blur-sm p-4 rounded-premium border border-warm shadow-lg flex items-center space-x-3">
+              <div class="p-2 bg-accent/20 text-accent rounded-full">
+                <i data-lucide="users" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <p class="text-xs text-gray-500 font-medium">Daily Customers</p>
+                <p class="text-lg font-bold text-gray-900">45+ Happy Visitors</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TRUST BAR / STATS STRIP -->
+  <section class="bg-primary text-white border-y border-primary-dark overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="space-y-1">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight flex justify-center items-center">
+            <span class="counter" data-target="20">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-accent-light">Years in Business</p>
+          <p class="text-[10px] sm:text-xs text-white/70">Established 2005</p>
+        </div>
+        <div class="space-y-1">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight flex justify-center items-center">
+            <span class="counter" data-target="45">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-accent-light">Daily Customers</p>
+          <p class="text-[10px] sm:text-xs text-white/70">Loyal Gujarat Base</p>
+        </div>
+        <div class="space-y-1">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight flex justify-center items-center">
+            <span class="counter" data-target="5">0</span>
+          </div>
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-accent-light">Categories</p>
+          <p class="text-[10px] sm:text-xs text-white/70">All Sizes &amp; Fits</p>
+        </div>
+        <div class="space-y-1">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight flex justify-center items-center">
+            <span class="text-accent-light mr-1">♻️</span>100%
+          </div>
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-accent-light">Quality Certified</p>
+          <p class="text-[10px] sm:text-xs text-white/70">Refurbished &amp; New Options</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PRODUCT CATEGORIES SECTION -->
+  <section id="products" class="py-20 md:py-28 bg-cream-dark/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16 reveal">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-primary">Our Shoe Collection</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold text-gray-900">Explore Five Premium Categories</p>
+        <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
+        <p class="text-gray-600">
+          Find premium quality new footwear or opt for certified refurbished models at nearly half the price. We cater to every foot size and driving preference.
+        </p>
+      </div>
+
+      <!-- Categories Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 mb-12 reveal">
+        <button class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold border border-warm bg-white text-gray-700 hover:border-primary hover:text-primary transition-all active" data-category="all">
+          Show All
+        </button>
+        <button class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold border border-warm bg-white text-gray-700 hover:border-primary hover:text-primary transition-all" data-category="Chelsea Boots">
+          Chelsea Boots
+        </button>
+        <button class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold border border-warm bg-white text-gray-700 hover:border-primary hover:text-primary transition-all" data-category="Sneakers">
+          Sneakers
+        </button>
+        <button class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold border border-warm bg-white text-gray-700 hover:border-primary hover:text-primary transition-all" data-category="Sport Shoes">
+          Sport Shoes
+        </button>
+        <button class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold border border-warm bg-white text-gray-700 hover:border-primary hover:text-primary transition-all" data-category="Riding Shoes">
+          Riding Shoes
+        </button>
+        <button class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold border border-warm bg-white text-gray-700 hover:border-primary hover:text-primary transition-all" data-category="Formal Shoes">
+          Formal Shoes
+        </button>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="products-grid-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Rendered via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WHAT MAKES US DIFFERENT (USP Section) -->
+  <section id="usps" class="py-20 md:py-28 bg-ebony text-white leather-grain relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16 reveal">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-accent-light">Why Choose Us</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold text-white">What Makes Us Different</p>
+        <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
+        <p class="text-gray-400">
+          For over 20 years, Kritesh Yadav has built My Shoes Hub on unique services that save money while bringing high-quality fashion to Bardoli.
+        </p>
+      </div>
+
+      <!-- USPs Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- ♻️ Buy Back -->
+        <div class="bg-ebony-light border border-white/10 p-8 rounded-premium flex flex-col justify-between hover:border-accent/40 transition-all duration-300 reveal group">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-accent/20 text-accent flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="rotate-ccw" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">Buy-Back &amp; Refurbishment</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              We purchase your old footwear, run them through an intensive, sanitizing 7-step repair process, and resell them at a huge markdown. Better for your wallet and the environment.
+            </p>
+          </div>
+          <div class="pt-6">
+            <span class="text-xs font-semibold text-accent-light tracking-wide uppercase">♻️ Eco-Friendly Pricing</span>
+          </div>
+        </div>
+
+        <!-- 👞 Rental -->
+        <div class="bg-ebony-light border border-white/10 p-8 rounded-premium flex flex-col justify-between hover:border-accent/40 transition-all duration-300 reveal group">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-accent/20 text-accent flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="calendar-range" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">Formal Shoe Rental</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              Rent premium whole-cut leather oxfords and formal slip-ons for weddings, interviews, or social gatherings. Starts at just ₹199 per day, freeing up cash for what matters.
+            </p>
+          </div>
+          <div class="pt-6">
+            <a href="#rental" class="text-xs font-bold text-accent hover:underline flex items-center">
+              Try Rental Calculator
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 ml-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 🎉 Festive Discounts -->
+        <div class="bg-ebony-light border border-white/10 p-8 rounded-premium flex flex-col justify-between hover:border-accent/40 transition-all duration-300 reveal group">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-accent/20 text-accent flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">Festive &amp; Bulk Deals</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              Diwali, Navratri, and Eid demand new outfits. We launch high-value family packages and custom group discounts for weddings in Bardoli and Surat regions.
+            </p>
+          </div>
+          <div class="pt-6">
+            <span class="text-xs font-semibold text-accent-light tracking-wide uppercase">🎉 Seasonal offers</span>
+          </div>
+        </div>
+
+        <!-- 🗄️ Large Collection -->
+        <div class="bg-ebony-light border border-white/10 p-8 rounded-premium flex flex-col justify-between hover:border-accent/40 transition-all duration-300 reveal group">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-accent/20 text-accent flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="store" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">Bardoli's Largest Vault</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              No more driving between multiple stores. We offer five distinct shoe categories including specialized safety riding shoes and Chelsea boots all in one retail location.
+            </p>
+          </div>
+          <div class="pt-6">
+            <a href="#products" class="text-xs font-bold text-accent hover:underline flex items-center">
+              View Categories
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 ml-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FORMAL SHOE RENTAL HIGHLIGHT (Calculator & Flow) -->
+  <section id="rental" class="py-20 md:py-28 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left: Explainer Column -->
+        <div class="lg:col-span-6 space-y-6 reveal">
+          <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20">
+            Smart Savings Option
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">
+            Premium Oxfords, Without the Premium Price Tag
+          </h2>
+          <p class="text-gray-600">
+            A wedding, job interview, or local festival shouldn't force you into buying high-end shoes that gather dust in your closet. Our formal shoe rental service delivers polished, high-shine leather shoes for any single-day or multi-day requirement.
+          </p>
+
+          <!-- Step-by-Step Guide -->
+          <div class="space-y-4 pt-4">
+            <div class="flex items-start space-x-3.5">
+              <div class="flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white font-bold text-sm shrink-0">1</div>
+              <div>
+                <h4 class="font-bold text-gray-900">Visit and Pick Your Size</h4>
+                <p class="text-sm text-gray-500">Walk into our Bardoli shop to choose your design and try on sizes for the perfect fit.</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-3.5">
+              <div class="flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white font-bold text-sm shrink-0">2</div>
+              <div>
+                <h4 class="font-bold text-gray-900">Pay Per-Day Rent + Deposit</h4>
+                <p class="text-sm text-gray-500">Pay the booking rate of ₹199/day along with a fully refundable security deposit of ₹500.</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-3.5">
+              <div class="flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white font-bold text-sm shrink-0">3</div>
+              <div>
+                <h4 class="font-bold text-gray-900">Return and Collect Cash</h4>
+                <p class="text-sm text-gray-500">Bring the shoes back. We instantly inspect them and refund your ₹500 deposit in cash or UPI.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Calculator Card -->
+        <div class="lg:col-span-6 reveal-right">
+          <div class="bg-white p-8 rounded-premium border border-warm shadow-premium max-w-md mx-auto relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-primary to-accent"></div>
+            <h3 class="text-xl font-bold text-gray-900 mb-6 flex items-center">
+              <i data-lucide="calculator" class="w-5 h-5 mr-2 text-primary"></i>
+              Instant Rental Calculator
+            </h3>
+
+            <div class="space-y-6">
+              <!-- Select Shoe Type -->
+              <div>
+                <label for="rental-shoe-select" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Select Shoe Style</label>
+                <select id="rental-shoe-select" class="w-full p-3 border border-gray-200 rounded-button bg-gray-50 text-sm focus:outline-none focus:border-primary font-medium">
+                  <!-- Generated options dynamically in app.js -->
+                </select>
+              </div>
+
+              <!-- Days Slider -->
+              <div>
+                <div class="flex justify-between items-center mb-2">
+                  <label for="rental-days-slider" class="block text-xs font-bold text-gray-600 uppercase tracking-wider">Number of Days</label>
+                  <span id="rental-days-display" class="text-sm font-bold text-primary">3 Days</span>
+                </div>
+                <input type="range" id="rental-days-slider" min="1" max="14" value="3" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-primary">
+                <div class="flex justify-between text-[10px] text-gray-400 font-semibold px-1 pt-1.5">
+                  <span>1 Day</span>
+                  <span>7 Days (20% Off)</span>
+                  <span>14 Days</span>
+                </div>
+              </div>
+
+              <!-- Calculation Breakdown -->
+              <div class="p-4 bg-cream rounded-button border border-warm/80 space-y-2.5 text-sm">
+                <div class="flex justify-between text-gray-600">
+                  <span>Rental Charge (<span id="calc-rate">₹199</span> x <span id="calc-days">3</span> days)</span>
+                  <span id="calc-raw-total" class="font-semibold text-gray-800">₹597</span>
+                </div>
+                <div id="calc-discount-row" class="flex justify-between text-green-700 font-medium">
+                  <span>Multi-day Discount (10% Off)</span>
+                  <span id="calc-discount-val">-₹60</span>
+                </div>
+                <div class="flex justify-between text-gray-600">
+                  <span>Refundable Security Deposit</span>
+                  <span>₹500</span>
+                </div>
+                <div class="border-t border-warm pt-3 mt-1 flex justify-between text-gray-900 font-bold text-base">
+                  <span>Total Payable Today</span>
+                  <span id="calc-final-total" class="text-primary">₹1,037</span>
+                </div>
+                <p class="text-[10px] text-gray-400 italic text-center pt-2">
+                  *₹500 deposit refunded immediately on return.
+                </p>
+              </div>
+
+              <!-- CTA to rent -->
+              <button id="calc-rent-btn" class="w-full py-4 bg-primary text-white font-bold rounded-button hover:bg-primary-light transition-all flex items-center justify-center shadow-md">
+                <i data-lucide="message-square" class="w-5 h-5 mr-2"></i>
+                Enquire Rental on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ABOUT / OWNER SECTION -->
+  <section id="about" class="py-20 md:py-28 bg-cream-dark/20 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left: Image grid of local heritage -->
+        <div class="lg:col-span-5 reveal-left">
+          <div class="relative max-w-sm sm:max-w-md mx-auto">
+            <!-- Decorative outline -->
+            <div class="absolute -inset-4 border-2 border-dashed border-accent/20 rounded-premium -z-10"></div>
+            <!-- Storefront Image -->
+            <!-- TODO: Swap with a real photo of Kritesh Yadav or the Bardoli storefront -->
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&q=80&w=600" 
+                 alt="Kritesh Yadav, Owner of My Shoes Hub" 
+                 class="rounded-premium shadow-premium aspect-[4/5] object-cover w-full">
+            
+            <div class="absolute -bottom-6 -right-6 bg-primary text-white p-6 rounded-premium shadow-lg max-w-[200px] border border-primary-dark">
+              <p class="text-3xl font-extrabold text-accent">2005</p>
+              <p class="text-xs uppercase tracking-wider text-white/80 font-bold mt-1">Established</p>
+              <p class="text-[10px] text-white/60 mt-1">Serving Gujarat for over two decades</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Business Legacy Story -->
+        <div class="lg:col-span-7 space-y-6 reveal">
+          <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20">
+            About Our Founder
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight">
+            Built on Trust, Serving Bardoli for Over 20 Years
+          </h2>
+          <div class="w-16 h-1 bg-accent rounded-full"></div>
+          
+          <div class="space-y-4 text-gray-600 leading-relaxed text-sm sm:text-base">
+            <p>
+              My Shoes Hub was established in <strong class="text-gray-900">2005</strong> by <strong class="text-gray-900">Kritesh Yadav</strong> with a simple goal: bringing premium, comfortable, and reliable shoes to the people of Bardoli, Gujarat.
+            </p>
+            <p>
+              What started as a small, specialized outlet has grown into a local retail landmark. We serve more than <strong class="text-gray-900">45+ recurring customers every day</strong>, welcoming families who have trusted us for multiple generations.
+            </p>
+            <p>
+              By offering specialized collections like reinforced riding shoes and smart Chelsea boots alongside our popular formal shoe rentals and buy-back refurbishment programs, we make sure that money is never a barrier to stepping out with confidence.
+            </p>
+          </div>
+
+          <div class="pt-4 flex items-center space-x-4">
+            <div>
+              <p class="text-base font-bold text-gray-900">Kritesh Yadav</p>
+              <p class="text-xs text-gray-500 font-semibold uppercase tracking-wider">Founder &amp; Proprietor</p>
+            </div>
+            <div class="w-px h-8 bg-gray-300"></div>
+            <div>
+              <p class="text-base font-bold text-primary">Bardoli, Gujarat</p>
+              <p class="text-xs text-gray-500 font-semibold uppercase tracking-wider">Main Store Location</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. TESTIMONIALS SECTION -->
+  <section id="testimonials" class="py-20 md:py-28 bg-cream relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16 reveal">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-primary">Customer Reviews</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold text-gray-900">What Our Customers Say</p>
+        <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
+        <p class="text-gray-600">
+          We treat our customers like family. Here are reviews from real locals who buy, trade, or rent footwear from our shop.
+        </p>
+      </div>
+
+      <!-- Testimonials Cards Grid -->
+      <div id="testimonials-grid-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Rendered via JavaScript from config.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. LOCATION & MAP SECTION -->
+  <section class="bg-cream-dark/40 py-20 border-y border-warm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Address card -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20">
+            Visit Our Store
+          </div>
+          <h2 class="text-3xl font-extrabold text-gray-900">Come Try Them On</h2>
+          <div class="w-16 h-1 bg-accent rounded-full"></div>
+          
+          <p class="text-gray-600 text-sm sm:text-base">
+            Walk into our retail outlet in Bardoli, Gujarat to explore hundreds of designs, test out our premium shoe fits, or enquire about custom rentals.
+          </p>
+
+          <div class="space-y-4 text-sm">
+            <div class="flex items-start space-x-3">
+              <div class="p-2 bg-primary/10 text-primary rounded-button mt-0.5">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900">Store Address</h4>
+                <p class="text-gray-600 mt-1">Opp. Sardar Vallabhbhai Patel Statue, Station Road, Bardoli, Gujarat 394601</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-3">
+              <div class="p-2 bg-primary/10 text-primary rounded-button mt-0.5">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900">Opening Hours</h4>
+                <p class="text-gray-600 mt-1">Monday - Sunday: 10:00 AM - 9:00 PM</p>
+                <p class="text-xs text-green-700 font-semibold mt-0.5">Open Today</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-3">
+              <div class="p-2 bg-primary/10 text-primary rounded-button mt-0.5">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900">Direct Inquiries</h4>
+                <p class="text-gray-600 mt-1">Phone: +91 12345 67892</p>
+                <p class="text-gray-600">WhatsApp: +91 12345 67892</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pt-2">
+            <a href="https://maps.google.com/?q=Station+Road,+Bardoli,+Gujarat+394601" target="_blank" class="inline-flex items-center text-sm font-bold text-primary hover:underline">
+              Open in Google Maps
+              <i data-lucide="external-link" class="w-4 h-4 ml-1.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="lg:col-span-7 h-96 w-full rounded-premium overflow-hidden border border-warm shadow-premium reveal-right">
+          <!-- TODO: Swap the placeholder iframe coordinates with real shop location coordinates on Google Maps API -->
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3722.2592534571933!2d73.11181181540306!3d21.10223698595568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be060b933a2bdab%3A0xe543eb72c05001ad!2sStation%20Rd%2C%20Bardoli%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1657194601000!5m2!1sen!2sin" 
+            class="w-full h-full border-0" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade" 
+            title="Google Maps location of My Shoes Hub in Bardoli">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CONTACT / ENQUIRY SECTION -->
+  <section id="contact" class="py-20 md:py-28 bg-ebony text-white leather-grain relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Left: Quick contact links -->
+        <div class="lg:col-span-5 space-y-6 reveal-left">
+          <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-accent/20 text-accent border border-accent/30">
+            Have Questions?
+          </div>
+          <h2 class="text-3xl font-extrabold text-white">Send Us an Enquiry</h2>
+          <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+            Interested in renting a formal shoe, buying a refurbished boot, or checking our size availability? Submit the quick enquiry form, or drop us a direct WhatsApp text.
+          </p>
+
+          <div class="pt-6 space-y-4">
+            <a href="tel:+911234567892" class="flex items-center p-4 bg-ebony-light border border-white/10 rounded-premium hover:border-accent/40 transition-colors group">
+              <div class="p-3 bg-primary/20 text-accent rounded-button group-hover:scale-110 transition-transform">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <div class="ml-4">
+                <p class="text-xs text-gray-500 font-semibold uppercase tracking-wider">Call Directly</p>
+                <p class="text-base font-bold text-white mt-0.5">+91 12345 67892</p>
+              </div>
+            </a>
+
+            <a id="contact-whatsapp-btn" href="#" target="_blank" class="flex items-center p-4 bg-ebony-light border border-white/10 rounded-premium hover:border-accent/40 transition-colors group">
+              <div class="p-3 bg-green-950/40 text-green-500 rounded-button group-hover:scale-110 transition-transform">
+                <i data-lucide="message-square" class="w-5 h-5"></i>
+              </div>
+              <div class="ml-4">
+                <p class="text-xs text-gray-500 font-semibold uppercase tracking-wider">WhatsApp Message</p>
+                <p class="text-base font-bold text-white mt-0.5">Start Instant Chat</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="lg:col-span-7 reveal-right">
+          <div class="bg-ebony-light border border-white/10 p-8 rounded-premium shadow-xl relative">
+            <h3 class="text-xl font-bold text-white mb-6">Enquiry Form</h3>
+            
+            <form id="enquiry-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Name -->
+                <div>
+                  <label for="form-name" class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Your Name *</label>
+                  <input 
+                    type="text" 
+                    id="form-name" 
+                    placeholder="Enter your name" 
+                    class="w-full p-3.5 bg-ebony/60 border border-white/15 rounded-button text-sm focus:outline-none focus:border-accent text-white placeholder-gray-500">
+                  <p id="error-name" class="text-red-500 text-xs mt-1.5 hidden"></p>
+                </div>
+                <!-- Phone -->
+                <div>
+                  <label for="form-phone" class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Phone Number *</label>
+                  <input 
+                    type="tel" 
+                    id="form-phone" 
+                    placeholder="10-digit mobile number" 
+                    class="w-full p-3.5 bg-ebony/60 border border-white/15 rounded-button text-sm focus:outline-none focus:border-accent text-white placeholder-gray-500">
+                  <p id="error-phone" class="text-red-500 text-xs mt-1.5 hidden"></p>
+                </div>
+              </div>
+
+              <!-- Product Interest dropdown -->
+              <div>
+                <label for="form-interest" class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">What are you interested in?</label>
+                <select 
+                  id="form-interest" 
+                  class="w-full p-3.5 bg-ebony/60 border border-white/15 rounded-button text-sm focus:outline-none focus:border-accent text-white font-medium">
+                  <option value="" disabled selected>Select an option...</option>
+                  <option value="Chelsea Boots">Chelsea Boots (Buy / Refurbish)</option>
+                  <option value="Sneakers">Sneakers (Buy / Refurbish)</option>
+                  <option value="Sport Shoes">Sport Shoes</option>
+                  <option value="Riding Shoes">Riding Shoes</option>
+                  <option value="Formal Shoes - Buy">Formal Shoes (Buy New)</option>
+                  <option value="Formal Shoes - Rental">Formal Shoes (Daily Rental)</option>
+                  <option value="Refurbishment service">Refurbish my own shoes</option>
+                  <option value="Other enquiry">General Enquiry</option>
+                </select>
+                <p id="error-interest" class="text-red-500 text-xs mt-1.5 hidden"></p>
+              </div>
+
+              <!-- Message -->
+              <div>
+                <label for="form-message" class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Your Message *</label>
+                <textarea 
+                  id="form-message" 
+                  rows="4" 
+                  placeholder="Specify shoe size, rental dates, or other questions..." 
+                  class="w-full p-3.5 bg-ebony/60 border border-white/15 rounded-button text-sm focus:outline-none focus:border-accent text-white placeholder-gray-500"></textarea>
+                <p id="error-message" class="text-red-500 text-xs mt-1.5 hidden"></p>
+              </div>
+
+              <!-- Submit button -->
+              <button 
+                type="submit" 
+                class="w-full py-4 bg-accent text-white font-bold rounded-button hover:bg-accent-light transition-all flex items-center justify-center shadow-lg shadow-accent/20">
+                <i data-lucide="send" class="w-4 h-4 mr-2"></i>
+                Submit Enquiry
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. FOOTER -->
+  <footer class="bg-ebony-light text-gray-400 border-t border-white/5 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start mb-12">
+        
+        <!-- Col 1: Wordmark & details -->
+        <div class="md:col-span-5 space-y-4">
+          <span class="text-xl font-extrabold tracking-tight text-white">
+            My Shoes<span class="text-accent font-semibold">Hub</span>
+          </span>
+          <p class="text-sm max-w-sm">
+            Providing premium footwear collections, customized daily rentals, and certified refurbishments to Gujarat since 2005.
+          </p>
+          <div class="flex space-x-3 pt-2">
+            <!-- Social Link Icons -->
+            <a href="https://facebook.com" target="_blank" class="p-2 bg-ebony border border-white/10 rounded-full hover:border-accent hover:text-accent transition-colors" aria-label="Facebook">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="p-2 bg-ebony border border-white/10 rounded-full hover:border-accent hover:text-accent transition-colors" aria-label="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="p-2 bg-ebony border border-white/10 rounded-full hover:border-accent hover:text-accent transition-colors" aria-label="Twitter">
+              <i data-lucide="twitter" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation Links -->
+        <div class="md:col-span-3 space-y-3 text-sm">
+          <h4 class="font-bold text-white tracking-wider uppercase text-xs">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="#products" class="hover:text-white transition-colors">Products Collection</a></li>
+            <li><a href="#usps" class="hover:text-white transition-colors">Why Choose Us</a></li>
+            <li><a href="#rental" class="hover:text-white transition-colors">Shoe Rental Calculator</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">About Kritesh Bhai</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Enquiry Form</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Quick Info -->
+        <div class="md:col-span-4 space-y-3 text-sm">
+          <h4 class="font-bold text-white tracking-wider uppercase text-xs">Main Store Location</h4>
+          <p class="leading-relaxed">
+            Opp. Sardar Vallabhbhai Patel Statue,<br>
+            Station Road, Bardoli,<br>
+            Gujarat 394601
+          </p>
+          <div class="pt-2 space-y-1">
+            <p>Phone: +91 12345 67892</p>
+            <p>WhatsApp: +91 12345 67892</p>
+            <p>Email: info@myshoeshub.com</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="border-t border-white/5 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
+        <p>&copy; <span id="current-year"></span> My Shoes Hub. All rights reserved. Designed by Kritesh Yadav.</p>
+        <p class="mt-2 sm:mt-0">Vercel Production Optimized &bull; Local Gujarat Retailer</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col space-y-2"></div>
+
+  <!-- Load Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
